@@ -9,6 +9,9 @@ The privacy, terms and support pages of every app now live on https://alexandrus
 pages. Do not import these old copies into the site again. Still served from here: Twenty Questions `/join` and
 `/.well-known/`, Thumbrot `/promote`, and every `app-ads.txt`.
 
+The sections below describe the setup before this move; where they differ, this section is right. `_redirects` works
+only on Cloudflare Pages: the GitHub Pages copy (`alexgamer92.github.io/apps-legal-pages/`) still shows the old text.
+
 ## Structure
 
 Each app gets its own folder:
