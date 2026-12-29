@@ -1,0 +1,14 @@
+# Chef Enzo: the legal pages moved to the developer site. The published app still opens these old addresses.
+# /app-ads.txt stays here for the ad networks.
+# No catch-all rule on purpose: every path not listed here is served as before.
+/ https://alexandrustruta.ro/games/chef-enzo/ 301
+/index.html https://alexandrustruta.ro/games/chef-enzo/ 301
+/privacy https://alexandrustruta.ro/games/chef-enzo/privacy/ 301
+/privacy/ https://alexandrustruta.ro/games/chef-enzo/privacy/ 301
+/privacy/index.html https://alexandrustruta.ro/games/chef-enzo/privacy/ 301
+/terms https://alexandrustruta.ro/games/chef-enzo/terms/ 301
+/terms/ https://alexandrustruta.ro/games/chef-enzo/terms/ 301
+/terms/index.html https://alexandrustruta.ro/games/chef-enzo/terms/ 301
+/support https://alexandrustruta.ro/games/chef-enzo/support/ 301
+/support/ https://alexandrustruta.ro/games/chef-enzo/support/ 301
+/support/index.html https://alexandrustruta.ro/games/chef-enzo/support/ 301

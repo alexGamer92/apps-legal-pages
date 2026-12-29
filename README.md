@@ -2,6 +2,13 @@
 
 Public legal and support pages for apps published by **alexGamer92**.
 
+## Moved to alexandrustruta.ro (30 December 2026)
+
+The privacy, terms and support pages of every app now live on https://alexandrustruta.ro (repo `alexstruta`,
+`content/legal/`). Edit them there. The HTML pages here are old copies: each app's `_redirects` sends visitors to the new
+pages. Do not import these old copies into the site again. Still served from here: Twenty Questions `/join` and
+`/.well-known/`, Thumbrot `/promote`, and every `app-ads.txt`.
+
 ## Structure
 
 Each app gets its own folder:

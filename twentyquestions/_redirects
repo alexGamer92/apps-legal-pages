@@ -1,0 +1,14 @@
+# Twenty Questions: the legal pages moved to the developer site. The published app still opens these old addresses.
+# /join (invite links) and /.well-known/apple-app-site-association stay here: the app needs them on this host.
+# No catch-all rule on purpose: every path not listed here is served as before.
+/ https://alexandrustruta.ro/games/twenty-questions/privacy/ 301
+/index.html https://alexandrustruta.ro/games/twenty-questions/privacy/ 301
+/privacy https://alexandrustruta.ro/games/twenty-questions/privacy/ 301
+/privacy/ https://alexandrustruta.ro/games/twenty-questions/privacy/ 301
+/privacy/index.html https://alexandrustruta.ro/games/twenty-questions/privacy/ 301
+/terms https://alexandrustruta.ro/games/twenty-questions/terms/ 301
+/terms/ https://alexandrustruta.ro/games/twenty-questions/terms/ 301
+/terms/index.html https://alexandrustruta.ro/games/twenty-questions/terms/ 301
+/support https://alexandrustruta.ro/games/twenty-questions/support/ 301
+/support/ https://alexandrustruta.ro/games/twenty-questions/support/ 301
+/support/index.html https://alexandrustruta.ro/games/twenty-questions/support/ 301

@@ -1,0 +1,14 @@
+# Thumbrot: the legal pages moved to the developer site. The published app still opens these old addresses.
+# /promote and /app-ads.txt stay here.
+# No catch-all rule on purpose: every path not listed here is served as before.
+/ https://alexandrustruta.ro/games/thumbrot/ 301
+/index.html https://alexandrustruta.ro/games/thumbrot/ 301
+/privacy https://alexandrustruta.ro/games/thumbrot/privacy/ 301
+/privacy/ https://alexandrustruta.ro/games/thumbrot/privacy/ 301
+/privacy/index.html https://alexandrustruta.ro/games/thumbrot/privacy/ 301
+/terms https://alexandrustruta.ro/games/thumbrot/terms/ 301
+/terms/ https://alexandrustruta.ro/games/thumbrot/terms/ 301
+/terms/index.html https://alexandrustruta.ro/games/thumbrot/terms/ 301
+/support https://alexandrustruta.ro/games/thumbrot/support/ 301
+/support/ https://alexandrustruta.ro/games/thumbrot/support/ 301
+/support/index.html https://alexandrustruta.ro/games/thumbrot/support/ 301
