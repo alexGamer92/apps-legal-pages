@@ -5,12 +5,13 @@ Public legal and support pages for apps published by **alexGamer92**.
 ## Moved to alexandrustruta.ro (30 December 2026)
 
 The privacy, terms and support pages of every app now live on https://alexandrustruta.ro (repo `alexstruta`,
-`content/legal/`). Edit them there. The HTML pages here are old copies: each app's `_redirects` sends visitors to the new
-pages. Do not import these old copies into the site again. Still served from here: Twenty Questions `/join` and
+`content/legal/`). Edit them there. Each app's `_redirects` sends visitors to the new
+pages. Do not import the HTML files here into the site. Still served from here: Twenty Questions `/join` and
 `/.well-known/`, Thumbrot `/promote`, and every `app-ads.txt`.
 
 The sections below describe the setup before this move; where they differ, this section is right. `_redirects` works
-only on Cloudflare Pages: the GitHub Pages copy (`alexgamer92.github.io/apps-legal-pages/`) still shows the old text.
+only on Cloudflare Pages, so the HTML files are small forwarding pages: they also cover the GitHub Pages copy
+(`alexgamer92.github.io/apps-legal-pages/`). The old legal text is in the git history.
 
 ## Structure
 
